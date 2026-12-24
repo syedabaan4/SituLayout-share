@@ -1,0 +1,127 @@
+class MenuItem {
+  const MenuItem(
+    this.id,
+    this.name,
+    this.category,
+    this.price,
+    this.description,
+    this.emoji,
+    this.rating,
+  );
+  final int id;
+  final String name, category, description, emoji;
+  final double price, rating;
+  String get imageAsset => 'assets/menu/$id.webp';
+}
+
+const menuItems = [
+  MenuItem(
+    1,
+    'Chicken Biryani',
+    'Mains',
+    9.50,
+    'Fragrant rice, tender chicken and warming spices.',
+    '🍛',
+    4.8,
+  ),
+  MenuItem(
+    2,
+    'Beef Burger',
+    'Mains',
+    8,
+    'Grilled beef, crisp lettuce and house sauce.',
+    '🍔',
+    4.7,
+  ),
+  MenuItem(
+    3,
+    'Margherita Pizza',
+    'Mains',
+    10,
+    'Tomato, mozzarella and fresh basil.',
+    '🍕',
+    4.9,
+  ),
+  MenuItem(
+    4,
+    'Pasta Alfredo',
+    'Mains',
+    9,
+    'Creamy parmesan sauce with ribbon pasta.',
+    '🍝',
+    4.6,
+  ),
+  MenuItem(
+    5,
+    'Club Sandwich',
+    'Mains',
+    7.50,
+    'Toasted layers with chicken and salad.',
+    '🥪',
+    4.5,
+  ),
+  MenuItem(
+    6,
+    'Caesar Salad',
+    'Sides',
+    6.50,
+    'Crisp greens, croutons and Caesar dressing.',
+    '🥗',
+    4.5,
+  ),
+  MenuItem(
+    7,
+    'French Fries',
+    'Sides',
+    3.50,
+    'Golden potato fries with a pinch of salt.',
+    '🍟',
+    4.7,
+  ),
+  MenuItem(
+    8,
+    'Tomato Soup',
+    'Sides',
+    4,
+    'Slow-cooked tomato with garden herbs.',
+    '🥣',
+    4.4,
+  ),
+  MenuItem(
+    9,
+    'Iced Latte',
+    'Drinks',
+    4.50,
+    'Espresso over ice with chilled milk.',
+    '🥤',
+    4.8,
+  ),
+  MenuItem(
+    10,
+    'Mango Smoothie',
+    'Drinks',
+    5,
+    'Blended ripe mango and yogurt.',
+    '🥭',
+    4.7,
+  ),
+  MenuItem(
+    11,
+    'Chocolate Brownie',
+    'Desserts',
+    4,
+    'Rich chocolate with a soft centre.',
+    '🍫',
+    4.9,
+  ),
+  MenuItem(
+    12,
+    'Cheesecake',
+    'Desserts',
+    5.50,
+    'Creamy vanilla on a biscuit base.',
+    '🍰',
+    4.8,
+  ),
+];
+MenuItem itemById(int id) => menuItems.firstWhere((i) => i.id == id);

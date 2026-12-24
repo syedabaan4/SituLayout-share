@@ -1,0 +1,168 @@
+{
+  "data_kind": "REAL_UNVALIDATED",
+  "exclusions": [
+    {
+      "file": "analysis\\data\\study\\study_P1001_1794130865490.csv",
+      "reason": "PILOT"
+    }
+  ],
+  "preferences": [
+    {
+      "participant_id": 10,
+      "preference": "Static",
+      "comment": ""
+    },
+    {
+      "participant_id": 11,
+      "preference": "No preference",
+      "comment": ""
+    },
+    {
+      "participant_id": 12,
+      "preference": "No preference",
+      "comment": ""
+    },
+    {
+      "participant_id": 1,
+      "preference": "Static",
+      "comment": ""
+    },
+    {
+      "participant_id": 2,
+      "preference": "No preference",
+      "comment": ""
+    },
+    {
+      "participant_id": 3,
+      "preference": "Adaptive",
+      "comment": ""
+    },
+    {
+      "participant_id": 4,
+      "preference": "No preference",
+      "comment": ""
+    },
+    {
+      "participant_id": 5,
+      "preference": "Adaptive",
+      "comment": ""
+    },
+    {
+      "participant_id": 6,
+      "preference": "No preference",
+      "comment": ""
+    },
+    {
+      "participant_id": 7,
+      "preference": "Adaptive",
+      "comment": ""
+    },
+    {
+      "participant_id": 8,
+      "preference": "No preference",
+      "comment": ""
+    },
+    {
+      "participant_id": 9,
+      "preference": "Adaptive",
+      "comment": ""
+    }
+  ],
+  "tlx_polarity": "1-7 raw; higher overall_performance=better; other five higher=worse",
+  "gates": "Requires preregistered human review",
+  "primary_interaction_log_time": {
+    "n": 11,
+    "mean": 0.0024383963326292213,
+    "ci95": [
+      -0.12519006661551182,
+      0.13006685928077025
+    ],
+    "dz": 0.012835200771142077,
+    "t_stat": 0.04256954506675856,
+    "t_p": 0.9668826685794659,
+    "wilcoxon_p": 0.9658203125
+  },
+  "walking_adaptive_minus_static_log": {
+    "n": 12,
+    "mean": 0.022703269426672407,
+    "ci95": [
+      -0.05525860930064529,
+      0.1006651481539901
+    ],
+    "dz": 0.1850259310381862,
+    "t_stat": 0.6409486265517476,
+    "t_p": 0.5346814469868367,
+    "wilcoxon_p": 0.6220703125
+  },
+  "seated_adaptive_minus_static_log": {
+    "n": 11,
+    "mean": 0.029202165295413286,
+    "ci95": [
+      -0.10615251441885828,
+      0.16455684500968484
+    ],
+    "dz": 0.14493981019925442,
+    "t_stat": 0.4807109676162536,
+    "t_p": 0.6410656027603164,
+    "wilcoxon_p": 0.6376953125
+  },
+  "seated_one_sided_95_upper_log_ratio": 0.13930531014836908,
+  "manipulation_walking_minus_seated_static_log": {
+    "n": 11,
+    "mean": 0.3238083595573862,
+    "ci95": [
+      0.1996041575656412,
+      0.44801256154913116
+    ],
+    "dz": 1.751449729147116,
+    "t_stat": 5.808901590750575,
+    "t_p": 0.0001708766178470805,
+    "wilcoxon_p": 0.0009765625
+  },
+  "walking_adaptive_minus_static_seconds": {
+    "n": 12,
+    "mean": 0.6213333333333341,
+    "ci95": [
+      -1.0905541409236097,
+      2.333220807590278
+    ],
+    "dz": 0.23060882894739324,
+    "t_stat": 0.798852416821691,
+    "t_p": 0.44128352693514017,
+    "wilcoxon_p": 0.5185546875
+  },
+  "seated_adaptive_minus_static_seconds": {
+    "n": 11,
+    "mean": 0.5321818181818183,
+    "ci95": [
+      -1.8262163730867407,
+      2.8905800094503773
+    ],
+    "dz": 0.15159637229276457,
+    "t_stat": 0.5027882864741294,
+    "t_p": 0.6260006899387938,
+    "wilcoxon_p": 0.7646484375
+  },
+  "complete_correct_participants": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "primary_definition": "(log AdaptiveWalking - log StaticWalking) - (log AdaptiveSeated - log StaticSeated)",
+  "direction": "Negative primary contrast favours adaptation more when walking",
+  "ci": "two-sided paired t 95% confidence intervals; Wilcoxon is a robustness check",
+  "seated_noninferiority": {
+    "preregistered_margin": 0.1,
+    "upper_ratio": 1.1494749928159143,
+    "upper_below_margin": false,
+    "note": "Interpret only under a completed preregistration; simulated data is not evidence"
+  }
+}

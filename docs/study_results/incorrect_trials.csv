@@ -1,0 +1,2 @@
+file,participant_id,condition_index,interface,context,task_set,target,pilot,correct,completion_s,hits,misses,drags,taps,misses_per_tap,mode_changes,non_full_share,instruction_views,interruptions
+study_P4_1794132087267.csv,4,1,Static,Seated,2,2,False,False,13.388,6,0,5,6,0.0,0,0.0,0,0
